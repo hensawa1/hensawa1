@@ -21,6 +21,3 @@ I'm an IT professional bridging the gap between **Infrastructure** and **Offensi
 ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
----
-### ⚡ GitHub Stats
-![Henrique's GitHub stats](https://github-readme-stats.vercel.app/api?username=hensawa1&show_icons=true&theme=dark)
